@@ -1,17 +1,12 @@
-# Dependencies
+# Welcome to Ulauncher Wiki
 
-* `quickly` via apt-get
-* `Gtk` v3.10
-* `fuzzywuzzy` via pip
-* `gir1.2-keybinder-3.0` via apt-get
-* `watchdog` via pip
-* `python-levenshtein` via apt-get
-* `mock`, `unittest`
+If you are looking for answers, use the sidebar.
 
+If you want to help with the project, here is what you can do:
 
-# Useful resources
-
-* Python GI API Reference - http://lazka.github.io/pgi-docs/
-* Reference apps - https://github.com/aaae/kazam, https://github.com/Guake/guake
-* Python GTK+ 3 Tutorial - http://python-gtk-3-tutorial.readthedocs.org/en/latest/basics.html
-* PyGTK tutorial - http://zetcode.com/gui/pygtk/
+***
+ ![Python](https://cdn2.iconfinder.com/data/icons/windows-8-metro-style/26/python.png) [Help with core functionality written in Python](Code-Contribution) by fixing Ulauncher bugs and implementing new features.
+***
+![Debian](https://cdn0.iconfinder.com/data/icons/flat-round-system/512/debian-24.png) [Automate Releases to Launchpad](https://github.com/Ulauncher/Ulauncher/issues/26) or make a script to create `.deb` file with all needed dependencies.
+***
+![Bug](https://cdn2.iconfinder.com/data/icons/crystalproject/24x24/apps/bug.png) [Find and report bugs](How to Report A New Bug).
