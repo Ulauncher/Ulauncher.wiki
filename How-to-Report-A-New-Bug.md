@@ -3,6 +3,6 @@
 1. Specify Ulauncher version (or commit hash)
 1. Specify OS name and version where bug can be reproduced
 1. Specify steps to reproduce
-1. Create a [gits](https://gist.github.com/) with Ulauncher log that you can find in `~/.cache/ulauncher/last.log`
+1. Create a [gist](https://gist.github.com/) with Ulauncher log that you can find in `~/.cache/ulauncher/last.log`
 1. Include link to the gist
 1. Submit an issue
