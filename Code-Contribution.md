@@ -15,8 +15,7 @@ OK. Now you need to
 If you're stuck with GTK things, you might want to check out [Useful Resources for a Python GTK Developer](Resources-for-a-Python-GTK-Developer).
 
 
-Directory Conventions
-=================
+### Directory Conventions
 
 * *Config directory* (`~/.config/ulauncher/apps`) should contain only human-readable config files or other assets
 * *Cache directory* (`~/.cache/ulauncher/apps`) should contain auto-generated files (logs, user query DB, etc.)
