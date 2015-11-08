@@ -1,0 +1,31 @@
+# API Design
+
+Since there is no HTTP server to serve a webpage and handle HTTP requests, Preferences UI is loaded via `file://` protocol and JS-to-Python communication is done via JSONP using custom scheme `prefs://` as a gateway.
+
+# JS to Python
+
+## JSONP Spec
+
+* Requests go to `prefs://...`
+* Callback name is `callback` and is passed in query string
+* Callback is called with arguments: `data`, `error`.
+* If `error` is `undefined`, response is successful
+* Python will respond with a JS string that calls a callback with data or error
+
+Example requests:
+* `prefs://get/all?callback=__jp32`
+* `prefs://set/autostart?value=1&callback=jp82`
+
+## JSONP Implementation
+
+There is a JSONP library in `data/ui/preferences/js/libs/jsonp.js`. It exposes a global function `jsonp(url, [options])`. And returns a promise.
+
+Usage:
+
+```js
+jsonp('prefs://get/all').then(function(data){
+    console.log('All user preferences', data);
+}).error(function(error){
+    console.error(error);
+});
+```
