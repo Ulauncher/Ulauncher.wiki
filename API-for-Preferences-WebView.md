@@ -2,6 +2,8 @@
 
 Since there is no HTTP server to serve a webpage and handle HTTP requests, Preferences UI is loaded via `file://` protocol and JS-to-Python communication is done via JSONP using custom scheme `prefs://` as a gateway.
 
+> Web Inspector is available from a context menu
+
 ## JS to Python
 
 ### JSONP Spec
