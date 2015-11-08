@@ -29,3 +29,4 @@ jsonp('prefs://get/all').then(function(data){
     console.error(error);
 });
 ```
+
