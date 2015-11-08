@@ -59,6 +59,8 @@ Request params: `value=(true|false)`
 * `/set/autostart-enabled`  
 Can only be turned on if `autostart-allwed` is `true`.  
 Request params: `value=(true|false)`
+* `/set/hotkey-show-app`  
+Request params: `value=(str)`. Example: `value=%3CPrimary%3ESpace`
 * `/show/hotkey-dialog`  
 Dialog box with a hotkey prompt will be displayed.  
 Specify name for `hotkey-set` notification.  
@@ -71,4 +73,5 @@ Request params: `url=(str)`
 
 Bellow are name-value pares for `onNotification(name, value)` calls.
 
-* `hotkey-set`, `{name: (str), value: (str)}`
+* `hotkey-set`, `{name: (str), value: (str), displayValue: (str)}`  
+Value example: `<Primary>Space`, Display value example: `Ctrl+Space`
