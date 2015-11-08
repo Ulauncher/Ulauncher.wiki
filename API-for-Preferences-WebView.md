@@ -20,13 +20,21 @@ Example requests:
 
 ### JSONP Implementation
 
-There is a JSONP library in `data/ui/preferences/js/libs/jsonp.js`. It exposes a global function `jsonp(url, [options])`. And returns a promise.
+There is a JSONP library in `data/ui/preferences/js/libs/jsonp.js`. It exposes a global function `jsonp(url, [params], [options])`. And returns a promise.
 
 Usage:
 
 ```js
 jsonp('prefs://get/all').then(function(data){
     console.log('All user preferences', data);
+}).error(function(error){
+    console.error(error);
+});
+```
+
+```js
+jsonp('/set/hotkey-show-app', {value: '<Primary>Space'}).then(function(){
+    console.log('Success');
 }).error(function(error){
     console.error(error);
 });
@@ -60,7 +68,7 @@ Request params: `value=(true|false)`
 Can only be turned on if `autostart-allwed` is `true`.  
 Request params: `value=(true|false)`
 * `/set/hotkey-show-app`  
-Request params: `value=(str)`. Example: `value=%3CPrimary%3ESpace`
+Request params: `value=(str)`. Example: `value=<Primary>Space`
 * `/show/hotkey-dialog`  
 Dialog box with a hotkey prompt will be displayed.  
 Specify name for `hotkey-set` notification.  
