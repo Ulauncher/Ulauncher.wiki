@@ -2,9 +2,9 @@
 
 Since there is no HTTP server to serve a webpage and handle HTTP requests, Preferences UI is loaded via `file://` protocol and JS-to-Python communication is done via JSONP using custom scheme `prefs://` as a gateway.
 
-# JS to Python
+## JS to Python
 
-## JSONP Spec
+### JSONP Spec
 
 * Requests go to `prefs://...`
 * Callback name is `callback` and is passed in query string
@@ -16,7 +16,7 @@ Example requests:
 * `prefs://get/all?callback=__jp32`
 * `prefs://set/autostart?value=1&callback=jp82`
 
-## JSONP Implementation
+### JSONP Implementation
 
 There is a JSONP library in `data/ui/preferences/js/libs/jsonp.js`. It exposes a global function `jsonp(url, [options])`. And returns a promise.
 
@@ -30,3 +30,34 @@ jsonp('prefs://get/all').then(function(data){
 });
 ```
 
+## Python to JS Notifications
+
+All asynchronous notifications should be handled in JS by implementing global `onNotification` function.
+It should take two arguments:
+
+* `name` - event name
+* `data` - value (can be of a different type)
+
+# Resources
+
+* `/get/all`  
+Returns a dictionary with all available user preferences.  
+Response:  
+  
+  ```js
+{
+    'show-indicator-icon': (bool), // Indicator (tray) icon visibility
+    'hotkey-show-app': (str), // Main hotkey. Example: 'Ctrl+Alt L', 'Super L+Space', etc.
+    'is-autostart-allowed': (bool),
+    'autostart-enabled': (bool),
+}
+```
+* `/set/show-indicator-icon`  
+Request params: `value=(true|false)`
+* `/set/autostart-enabled`  
+Can only be turned on if `is-autostart-allwed` is `true`.  
+Request params: `value=(true|false)`
+
+# Notifications
+
+None at the moment.
