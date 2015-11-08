@@ -50,20 +50,25 @@ Response:
 {
     'show-indicator-icon': (bool), // Indicator (tray) icon visibility
     'hotkey-show-app': (str), // Main hotkey. Example: 'Ctrl+Alt L', 'Super L+Space', etc.
-    'is-autostart-allowed': (bool),
+    'autostart-allowed': (bool),
     'autostart-enabled': (bool),
 }
 ```
 * `/set/show-indicator-icon`  
 Request params: `value=(true|false)`
 * `/set/autostart-enabled`  
-Can only be turned on if `is-autostart-allwed` is `true`.  
+Can only be turned on if `autostart-allwed` is `true`.  
 Request params: `value=(true|false)`
 * `/hotkey-dialog`  
 Dialog box with a hotkey prompt will be displayed.  
 Specify name for `hotkey-set` notification.  
 Request params: `name=(str)`
+* `/open-web-url`  
+Used to open URL in a user's default browser.  
+Request params: `url=(str)`
 
 # Notifications
 
-* `hotkey-set`: `{name: (str), value: (str)}`
+Bellow are name-value pares for `onNotification(name, value)` calls.
+
+* `hotkey-set`, `{name: (str), value: (str)}`
