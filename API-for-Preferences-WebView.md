@@ -59,11 +59,11 @@ Request params: `value=(true|false)`
 * `/set/autostart-enabled`  
 Can only be turned on if `autostart-allwed` is `true`.  
 Request params: `value=(true|false)`
-* `/hotkey-dialog`  
+* `/show/hotkey-dialog`  
 Dialog box with a hotkey prompt will be displayed.  
 Specify name for `hotkey-set` notification.  
 Request params: `name=(str)`
-* `/open-web-url`  
+* `/open/web-url`  
 Used to open URL in a user's default browser.  
 Request params: `url=(str)`
 
