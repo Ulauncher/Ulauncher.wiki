@@ -66,4 +66,4 @@ Request params: `name=(str)`
 
 # Notifications
 
-None at the moment.
+* `hotkey-set`: `{name: (str), value: (str)}`
