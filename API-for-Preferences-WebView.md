@@ -79,7 +79,7 @@ Request params: `url=(str)`
 
 # Notifications
 
-Bellow are name-value pares for `onNotification(name, value)` calls.
+Bellow are name-value pares for `onNotification(name, data)` calls.
 
 * `hotkey-set`, `{name: (str), value: (str), displayValue: (str)}`  
 Value example: `<Primary>Space`, Display value example: `Ctrl+Space`
