@@ -60,6 +60,7 @@ Response:
     'hotkey-show-app': (str), // Main hotkey. Example: 'Ctrl+Alt L', 'Super L+Space', etc.
     'autostart-allowed': (bool),
     'autostart-enabled': (bool),
+    'theme-name': (str),
 }
 ```
 * `/set/show-indicator-icon`  
@@ -69,6 +70,8 @@ Can only be turned on if `autostart-allwed` is `true`.
 Request params: `value=(true|false)`
 * `/set/hotkey-show-app`  
 Request params: `value=(str)`. Example: `value=<Primary>Space`
+* `/set/theme-name`  
+Request params: `value=(str)`. Example: `value=light`
 * `/show/hotkey-dialog`  
 Dialog box with a hotkey prompt will be displayed.  
 Specify name for `hotkey-set` notification.  
