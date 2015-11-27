@@ -79,6 +79,8 @@ Request params: `name=(str)`
 * `/open/web-url`  
 Used to open URL in a user's default browser.  
 Request params: `url=(str)`
+* `/close`  
+Closes preferences window
 
 # Notifications
 
