@@ -61,6 +61,7 @@ Response:
     'autostart-allowed': (bool),
     'autostart-enabled': (bool),
     'theme-name': (str),
+    'version': (str), // current ulauncher version
 }
 ```
 * `/set/show-indicator-icon`  
