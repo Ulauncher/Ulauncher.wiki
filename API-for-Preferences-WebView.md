@@ -70,6 +70,9 @@ Request params: `value=(true|false)`
 * `/set/autostart-enabled`  
 Can only be turned on if `autostart-allwed` is `true`.  
 Request params: `value=(true|false)`
+* `/set/show-recent-apps`  
+If set to true, a list of recent apps will be shown on by default.  
+Request params: `value=(true|false)`
 * `/set/hotkey-show-app`  
 Request params: `value=(str)`. Example: `value=<Primary>Space`
 * `/set/theme-name`  
