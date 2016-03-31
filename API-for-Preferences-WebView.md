@@ -60,6 +60,7 @@ Response:
     'hotkey-show-app': (str), // Main hotkey. Example: 'Ctrl+Alt L', 'Super L+Space', etc.
     'autostart-allowed': (bool),
     'autostart-enabled': (bool),
+    'show-recent-apps': (bool),
     'theme-name': (str),
     'version': (str), // current ulauncher version
 }
