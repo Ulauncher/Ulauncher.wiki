@@ -54,17 +54,17 @@ It should take two arguments:
 Returns a dictionary with all available user preferences.  
 Response:  
   
-  ```js
-{
-    'show-indicator-icon': (bool), // Indicator (tray) icon visibility
-    'hotkey-show-app': (str), // Main hotkey. Example: 'Ctrl+Alt L', 'Super L+Space', etc.
-    'autostart-allowed': (bool),
-    'autostart-enabled': (bool),
-    'show-recent-apps': (bool),
-    'theme-name': (str),
-    'version': (str), // current ulauncher version
-}
-```
+   ```js
+   {
+       'show-indicator-icon': (bool), // Indicator (tray) icon visibility
+       'hotkey-show-app': (str), // Main hotkey. Example: 'Ctrl+Alt L', 'Super L+Space', etc.
+       'autostart-allowed': (bool),
+       'autostart-enabled': (bool),  
+       'show-recent-apps': (bool),
+       'theme-name': (str),
+       'version': (str), // current ulauncher version
+   }
+   ```
 * `/set/show-indicator-icon`  
 Request params: `value=(true|false)`
 * `/set/autostart-enabled`  
@@ -86,6 +86,30 @@ Used to open URL in a user's default browser.
 Request params: `url=(str)`
 * `/close`  
 Closes preferences window
+
+## Shortcuts API
+
+* `/get/all`  
+Returns an array of shortcuts. Example:
+   ```js
+   [
+     {
+       'id': 'dad51010-04ee-44fc-81c4-ed6fb72cbf19',
+       'icon': 'file:///...', // retrieved using `/choose/image`
+       'name': 'Google Maps',
+       'keyword': 'gmaps',
+       'cmd': 'https://www.google.com.ua/maps/search/%s' // `%s` will replace with watever value is entered after a keyword
+     },
+     ...
+   ]
+   ```
+* `/shortcut/add`  
+Request params (all values must be string type): `icon`, `name` (display name), `keyword`, `cmd` (can be URL, CLI command, or an executable script if it starts with `#!`)
+* `/shortcut/edit`  
+Request parameters are the same, with an additional `id=(str)` param.
+* `/shortcut/delete`  
+Request params: `id=(str)`
+
 
 # Notifications
 
