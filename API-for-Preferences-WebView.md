@@ -81,6 +81,9 @@ Request params: `value=(str)`. Example: `value=light`
 Dialog box with a hotkey prompt will be displayed.  
 Specify name for `hotkey-set` notification.  
 Request params: `name=(str)`
+* `/show/file-browser`  
+Request params: `type=(image|all)`, `name=(str)`
+Opens a file browser window and blocks settings UI. When file is selected `file-select` notification is fired with the same `name` as in the request, plus `path` value.
 * `/open/web-url`  
 Used to open URL in a user's default browser.  
 Request params: `url=(str)`
@@ -90,7 +93,8 @@ Closes preferences window
 ## Shortcuts API
 
 * `/get/all`  
-Returns an array of shortcuts. Example:
+Returns an array of shortcuts. Example:  
+
    ```js
    [
      {
@@ -117,3 +121,5 @@ Bellow are name-value pares for `onNotification(name, data)` calls.
 
 * `hotkey-set`, `{name: (str), value: (str), displayValue: (str)}`  
 Value example: `<Primary>Space`, Display value example: `Ctrl+Space`
+* `file-select`, `{name: (str), path: (str)}`  
+If `path` is empty, no file was selected.
