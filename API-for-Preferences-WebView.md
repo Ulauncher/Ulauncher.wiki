@@ -99,7 +99,7 @@ Returns an array of shortcuts. Example:
    [
      {
        'id': 'dad51010-04ee-44fc-81c4-ed6fb72cbf19',
-       'icon': 'file:///...', // retrieved using `/choose/image`
+       'icon': 'file:///...', // retrieved using `/show/file-browser`
        'name': 'Google Maps',
        'keyword': 'gmaps',
        'cmd': 'https://www.google.com.ua/maps/search/%s' // `%s` will replace with watever value is entered after a keyword
