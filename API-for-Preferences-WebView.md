@@ -92,7 +92,7 @@ Closes preferences window
 
 ## Shortcuts API
 
-* `/get/all`  
+* `/shortcuts/all`  
 Returns an array of shortcuts. Example:  
 
    ```js
