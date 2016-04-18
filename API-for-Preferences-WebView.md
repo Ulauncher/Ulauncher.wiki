@@ -108,7 +108,8 @@ Returns an array of shortcuts. Example:
    ]
    ```
 * `/shortcut/add`  
-Request params (all values must be string type): `icon`, `name` (display name), `keyword`, `cmd` (can be URL, CLI command, or an executable script if it starts with `#!`)
+Request params (all values must be string type): `icon`, `name` (display name), `keyword`, `cmd` (can be URL, CLI command, or an executable script if it starts with `#!`)  
+Return value: `{id: (str)}`
 * `/shortcut/edit`  
 Request parameters are the same, with an additional `id=(str)` param.
 * `/shortcut/delete`  
