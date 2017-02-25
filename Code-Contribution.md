@@ -5,12 +5,12 @@ Before starting hacking, read [Python Code Style Guides](Python-Code-Style-Guide
 
 OK. Now you need to
 
-1. Fork the repo. Obviously.
+1. Fork the repo.
 1. Branch out from **dev**.
-1. Write code. (use `./run` to run Ulauncher for development. Make sure you closed already running instance.)
-1. Test your code on as many distros as you can. (You might find [How to Build .deb](How-to-Build-.deb) useful)
+1. Write code. (use `./dev-run.sh` to run Ulauncher for development. Make sure you closed already running instance.)
+1. Test your code on as many distros as you can.
 1. Write unit tests if you feel like they are needed for your changes.
-1. Create a merge request and **specify platform names and versions** on which you have tested your code.
+1. Create a pull request and **specify platform names and versions** on which you have tested your code.
 
 If you're stuck with GTK things, you might want to check out [Useful Resources for a Python GTK Developer](Resources-for-a-Python-GTK-Developer).
 
@@ -18,4 +18,8 @@ If you're stuck with GTK things, you might want to check out [Useful Resources f
 ### Directory Conventions
 
 * *Config directory* (`~/.config/ulauncher/apps`) should contain only human-readable config files or other assets
-* *Cache directory* (`~/.cache/ulauncher/apps`) should contain auto-generated files (logs, user query DB, etc.)
+* *Cache directory* (`~/.cache/ulauncher_cache/apps`) should contain auto-generated files (logs, user query DB, etc.)
+
+---
+
+Ask questions at https://gitter.im/Ulauncher/General
