@@ -79,11 +79,12 @@ Request params: `value=(str)`. Example: `value=<Primary>Space`
 Request params: `value=(str)`. Example: `value=light`
 * `/show/hotkey-dialog`  
 Dialog box with a hotkey prompt will be displayed.  
-Specify name for `hotkey-set` notification.  
-Request params: `name=(str)`
+Request params: `name=(str)`  
+Notificaton data: `{value: (str), displayValue: (str)}`
 * `/show/file-browser`  
 Request params: `type=(image|all)`, `name=(str)`
-Opens a file browser window and blocks settings UI. When file is selected `file-select` notification is fired with the same `name` as in the request, plus `path` value.
+Opens a file browser window and blocks settings UI. When file is selected `file-select` notification is fired with the same `name` as in the request, plus `path` value.  
+Notificaton data: `{value: (path)}`
 * `/open/web-url`  
 Used to open URL in a user's default browser.  
 Request params: `url=(str)`
@@ -109,18 +110,13 @@ Returns an array of shortcuts. Example:
    ```
 * `/shortcut/add`  
 Request params (all values must be string type): `icon`, `name` (display name), `keyword`, `cmd` (can be URL, CLI command, or an executable script if it starts with `#!`)  
-Return value: `{id: (str)}`
+Return value: `{id: (str), name: (str), keyword: (str), cmd: (str)}`
 * `/shortcut/update`  
-Request parameters are the same, with an additional `id=(str)` param.
+Return value: `{id: (str), name: (str), keyword: (str), cmd: (str)}`
 * `/shortcut/delete`  
 Request params: `id=(str)`
 
 
 # Notifications
 
-Bellow are name-value pares for `onNotification(name, data)` calls.
-
-* `hotkey-set`, `{name: (str), value: (str), displayValue: (str)}`  
-Value example: `<Primary>Space`, Display value example: `Ctrl+Space`
-* `file-select`, `{name: (str), path: (str)}`  
-If `path` is empty, no file was selected.
+Frontend must implement `window.onNotification(name, data)` function.
