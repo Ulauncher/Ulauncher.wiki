@@ -46,7 +46,7 @@ All asynchronous notifications should be handled in JS by implementing global `o
 It should take two arguments:
 
 * `name` - event name
-* `data` - value (can be of a different type)
+* `data` - value (can be of an arbitrary type)
 
 # Resources
 
@@ -113,9 +113,45 @@ Request params (all values must be string type): `icon`, `name` (display name), 
 Return value: `{id: (str), name: (str), keyword: (str), cmd: (str)}`
 * `/shortcut/update`  
 Return value: `{id: (str), name: (str), keyword: (str), cmd: (str)}`
-* `/shortcut/delete`  
+* `/shortcut/remove`  
 Request params: `id=(str)`
 
+## Extensiosns API
+
+* `/shortcut/get-all`  
+Returns an array of shortcuts. Example:  
+
+   ```js
+   [
+     {
+      url: 'https://github.com/ulauncher/ulauncher-timer',
+      name: 'Timer',
+      icon: 'https://assets-cdn.github.com/favicon.ico',
+      description: 'Countdown timer with notifications',
+      developer_name: 'Aleksandr Gornostal',
+      version: '1.2.3',
+      preferences: [
+        {
+          id: 'keyword',
+          type: 'keyword',
+          name: 'My Timer',
+          default_value: 'ti',
+          user_value: 't',
+          value: 't'
+        },
+        ...
+     },
+     ...
+   ]
+   ```
+* `/extension/add`  
+Request params: `{url: '(Github project URL)'}`  
+Return value: `{id: (str), name: (str), keyword: (str), cmd: (str)}`
+* `/extension/update`  
+Request params: `{url: '(Github project URL)', preferences: {prefId1: value1, prefId2: value2, ...}}`  
+Return value: `{id: (str), name: (str), keyword: (str), cmd: (str)}`
+* `/extension/remove`  
+Request params: `{url: '(Github project URL)'}`  
 
 # Notifications
 
