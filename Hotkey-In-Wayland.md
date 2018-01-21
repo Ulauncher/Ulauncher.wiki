@@ -1,0 +1,13 @@
+Fedora and Ubuntu (since 17.04) start [Wayland](https://wayland.freedesktop.org/) session by default.
+Ulauncher in Wayland does not receive hotkey events when triggered from some windows (like terminal or OS Settings).
+
+Please follow these steps to fix that:
+* Install package `wmctrl` (needed to activate app focus)
+* Open Ulauncher Preferences and set hotkey to something you'll never use
+* Open `OS Settings > Devices > Keyboard > Add Hotkey > Scroll all the way down > Click +`
+* In Command enter `ulauncher-toggle`, set name and shortcut, then click Add
+
+Another option is to switch from Wayland to X11:
+* Log out
+* Click on a gear box and select `GNOME on Xorg`
+* Set Ulauncher hotkey as usual
