@@ -7,6 +7,8 @@ Please follow these steps to fix that:
 * Open `OS Settings > Devices > Keyboard > Add Hotkey > Scroll all the way down > Click +`
 * In Command enter `ulauncher-toggle`, set name and shortcut, then click Add
 
+> If you followed the instructions and Ulauncher still doesn't get focus when launched, try the workaround in [this comment](https://github.com/Ulauncher/Ulauncher/issues/183#issuecomment-360592973).
+
 Another option is to switch from Wayland to X11:
 * Log out
 * Click on a gear box and select `GNOME on Xorg`
