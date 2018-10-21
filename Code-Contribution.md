@@ -22,4 +22,4 @@ If you're stuck with GTK things, you might want to check out [Useful Resources f
 
 ---
 
-Ask questions at https://gitter.im/Ulauncher/General
+If you have any questions, feel free to ask at https://gitter.im/Ulauncher/General
