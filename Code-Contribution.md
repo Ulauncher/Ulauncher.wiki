@@ -1,16 +1,16 @@
-You can fix any existing bugs or implement features that are approved by maintainers (i.e., there is a github issue with set milestone).  
+You can fix any existing bugs or implement features/improvements that are marked with [contributor-friendly](https://github.com/Ulauncher/Ulauncher/labels/contributor-friendly) label.  
 If you want to implement a new feature that's not listed among Github issues, please create a new issue and get feedback from maintainers first.
 
 Before starting hacking, read [Python Code Style Guides](Python-Code-Style-Guides).
 
 OK. Now you need to
 
-1. Fork the repo.
-1. Branch out from **dev**.
-1. Write code. (use `./dev-run.sh` to run Ulauncher for development. Make sure you closed already running instance.)
-1. Test your code on as many distros as you can.
-1. Write unit tests if you feel like they are needed for your changes.
-1. Create a pull request and **specify platform names and versions** on which you have tested your code.
+1. Fork the repo
+1. Branch out from **dev**
+1. Write code
+1. Test your code in as many distros as you can
+1. Write unit tests if you feel like they are needed for your changes
+1. Create a pull request and **specify platform names and versions** on which you have tested your code
 
 If you're stuck with GTK things, you might want to check out [Useful Resources for a Python GTK Developer](Resources-for-a-Python-GTK-Developer).
 
@@ -22,4 +22,4 @@ If you're stuck with GTK things, you might want to check out [Useful Resources f
 
 ---
 
-If you have any questions, feel free to ask at https://gitter.im/Ulauncher/General
+If you have any questions, feel free to ask in a Github issue.
