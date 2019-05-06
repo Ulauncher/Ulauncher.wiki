@@ -1,5 +1,11 @@
+
+| Project | Contributor-friendly Issues |
+---|---
+| Ulauncher App | [![GitHub issues by-label](https://img.shields.io/github/issues/Ulauncher/Ulauncher/contributor-friendly.svg?color=3cf014&label=All%20contributor-friendly&style=for-the-badge)](https://github.com/Ulauncher/Ulauncher/labels/contributor-friendly) <br> [![GitHub issues by-label](https://img.shields.io/github/issues/Ulauncher/Ulauncher/Python.svg?color=5319e7&label=Python&style=for-the-badge)](https://github.com/Ulauncher/Ulauncher/labels/Python) <br> [![GitHub issues by-label](https://img.shields.io/github/issues/Ulauncher/Ulauncher/JS.svg?color=a553cc&label=JS&style=for-the-badge)](https://github.com/Ulauncher/Ulauncher/labels/JS) <br> [![GitHub issues by-label](https://img.shields.io/github/issues/Ulauncher/Ulauncher/Linux.svg?color=0e035e&label=Linux&style=for-the-badge)](https://github.com/Ulauncher/Ulauncher/labels/Linux)|
+
 You can fix any existing bugs or implement features/improvements that are marked with [contributor-friendly](https://github.com/Ulauncher/Ulauncher/labels/contributor-friendly) label.  
 If you want to implement a new feature that's not listed among Github issues, please create a new issue and get feedback from maintainers first.
+
 
 Before starting hacking, read [Python Code Style Guides](Python-Code-Style-Guides).
 
