@@ -1,1 +1,1 @@
-[Ulauncher](http://ulauncher.io) on [Gitter](https://gitter.im/Ulauncher/General) | [Twitter](twitter.com/ulauncherapp)
+[Ulauncher](http://ulauncher.io) | [Twitter](twitter.com/ulauncherapp)
