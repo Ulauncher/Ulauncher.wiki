@@ -1,4 +1,4 @@
-# How Ulauncher launches apps (as of 5.12.0)
+# How Ulauncher launches apps (as of 5.14.0)
 
 Ulauncher uses [Gio.DesktopAppInfo](https://lazka.github.io/pgi-docs/Gio-2.0/classes/DesktopAppInfo.html) to read app info.
 
@@ -7,7 +7,7 @@ Ulauncher uses [Gio.DesktopAppInfo](https://lazka.github.io/pgi-docs/Gio-2.0/cla
 The problem is, those apps then become child processes of the main Ulauncher process, so if you exit or restart Ulauncher, or if it crashes, the apps you opened with Ulauncher would be terminated, so we don't do that any more.
 
 Now instead we use these two ways to prevent this issue
-1. Launch the app with `subprocess.Popen()` with the flag `start_new_session=True` This isn't enough when running Ulauncher as a service with systemd, but it should work for systems without systemd.
+1. Launch the app with `GLib.spawn_async()` with some flags and arguments to pass environment variables and start the app in s new session. This isn't enough when running Ulauncher as a service with systemd, but it should work for systems without systemd.
 2. Use `systemd-run` with the `--slice` argument to open the apps in a new cgroup (used when `systemd-run` exists on your system).
 
 To actually open the apps, the argument in the desktop entry `Exec` line is used, after stripping field codes like `%f`, `%F`, `%u` etc.
