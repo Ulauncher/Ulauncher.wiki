@@ -8,7 +8,7 @@ The problem is, those apps then become child processes of the main Ulauncher pro
 
 Now instead we use these two ways to prevent this issue
 1. Launch the app with `GLib.spawn_async()` with some flags and arguments to pass environment variables and start the app in s new session. This isn't enough when running Ulauncher as a service with systemd, but it should work for systems without systemd.
-2. Use `systemd-run` with the `--slice` argument to open the apps in a new cgroup (used when `systemd-run` exists on your system).
+2. Use `systemd-run` to open the apps in a different scope than Ulauncher's.
 
 To actually open the apps, the argument in the desktop entry `Exec` line is used, after stripping field codes like `%f`, `%F`, `%u` etc.
 
