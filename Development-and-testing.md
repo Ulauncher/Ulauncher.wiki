@@ -4,13 +4,18 @@
 
 ```bash
 make run-container
-# within a container
+
+# then within a container:
 make deb
 ```
 
 ### Arch
 
-TBD
+```bash
+git clone https://aur.archlinux.org/ulauncher-git.git
+cd ulauncher-git
+makepkg -is
+```
 
 ### Fedora
 
