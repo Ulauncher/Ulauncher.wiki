@@ -14,7 +14,12 @@ make deb
 ```bash
 git clone https://aur.archlinux.org/ulauncher-git.git
 cd ulauncher-git
+# edit PKGBUILD. Find line:
+# source=("ulauncher::git+https://github.com/Ulauncher/Ulauncher.git")
+# If you want to build from branch xxx, append `#branch=xxx` to the URL:
+# source=("ulauncher::git+https://github.com/Ulauncher/Ulauncher.git#branch=xxx")
 makepkg -is
+
 sudo pacman -S fakeroot # if it asks for it
 ```
 
