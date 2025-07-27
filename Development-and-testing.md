@@ -15,6 +15,7 @@ make deb
 git clone https://aur.archlinux.org/ulauncher-git.git
 cd ulauncher-git
 makepkg -is
+sudo pacman -S fakeroot # if it asks for it
 ```
 
 ### Fedora
