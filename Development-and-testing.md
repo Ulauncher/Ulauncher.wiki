@@ -25,4 +25,8 @@ sudo pacman -S fakeroot # if it asks for it
 
 ### Fedora
 
-TBD
+```bash
+mkdir ulauncher-build
+cd ulauncher-build
+curl https://src.fedoraproject.org/rpms/ulauncher/blob/rawhide/f/ulauncher.spec -o ulauncher.spec
+```
